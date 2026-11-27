@@ -1,0 +1,59 @@
+/* Design tokens de Grano — valores muestreados de las capturas de Figma */
+:root {
+  /* Color */
+  --color-bg: #c8b8a0;            /* fondo arena */
+  --color-surface: #d9d9d9;       /* tarjetas, header, olas */
+  --color-surface-pressed: #cec5b9;
+  --color-brand: #3b240d;         /* café oscuro: botones, encabezado de pedido */
+  --color-on-brand: #f3ece3;
+  --color-on-brand-muted: #c9bcae;
+  --color-text: #1e1e1e;
+  --color-text-muted: #4a4a4a;
+  --color-image-bg: #d6cff6;      /* lavanda detrás de las fotos */
+  --color-disabled: #393939;
+  --color-on-disabled: #bdbdbd;
+
+  --color-available: #9e7347;
+  --color-soldout: #852020;
+
+  --color-status-pending: #9a070a;    /* recibido / por empezar */
+  --color-status-preparing: #ca893a;
+  --color-status-ready: #567842;
+  --color-status-delivered: #5d47da;
+  --color-danger: #9a070a;
+
+  /* Tipografía */
+  --font-display: 'Dosis Variable', 'Dosis', 'Trebuchet MS', sans-serif;
+  --font-body: 'Open Sans Variable', 'Open Sans', system-ui, sans-serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.625rem;
+  --text-2xl: 2.25rem;
+
+  /* Espaciado */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* Radios */
+  --radius-sm: 10px;
+  --radius-md: 20px;
+  --radius-lg: 30px;
+  --radius-pill: 999px;
+
+  /* Sombras */
+  --shadow-card: 0 4px 6px rgb(0 0 0 / 0.25);
+  --shadow-soft: 0 2px 4px rgb(0 0 0 / 0.2);
+  --shadow-wave: drop-shadow(0 4px 4px rgb(0 0 0 / 0.25));
+
+  /* Layout */
+  --app-max-width: 480px;
+  --tabbar-height: 56px;
+  --tabbar-offset: 16px;
+}
