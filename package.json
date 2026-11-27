@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "concurrently -k -n api,web -c yellow,cyan \"npm:api\" \"npm:web\"",
     "web": "vite",
-    "api": "node scripts/seed.mjs && json-server db.json --port 3001 --delay 600",
+    "api": "json-server db.json --port 3001 --delay 600",
     "build": "tsc --noEmit && vite build",
     "typecheck": "tsc --noEmit",
     "preview": "vite preview"
