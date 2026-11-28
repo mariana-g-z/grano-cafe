@@ -16,7 +16,7 @@ export default function ProductCard({ product, qty, onAdd, onSetQty }: Props) {
   return (
     <article className={`product-card${soldOut ? ' is-soldout' : ''}`}>
       <div className="product-card__box">
-        <ProductImage category={category} />
+        <ProductImage name={name} category={category} />
         <div className="product-card__body">
           <h3 className="product-card__name clamp-2" title={name}>{name}</h3>
           <p className="product-card__category truncate">{category}</p>

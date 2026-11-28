@@ -1,37 +1,138 @@
 {
   "menu": [
-    { "id": 1, "name": "Flat white", "price": 62, "category": "café", "soldOut": false },
-    { "id": 2, "name": "Chai latte con leche de avena", "price": 74, "category": "té", "soldOut": true },
-    { "id": 3, "name": "Espresso doble", "price": 45, "category": "café", "soldOut": false },
-    { "id": 4, "name": "Cold brew de origen Chiapas con espuma de vainilla", "price": 85, "category": "café", "soldOut": false },
-    { "id": 5, "name": "Matcha latte", "price": 78, "category": "té", "soldOut": false },
-    { "id": 6, "name": "Croissant de mantequilla", "price": 48, "category": "panadería", "soldOut": false },
-    { "id": 7, "name": "Concha de vainilla", "price": 32, "category": "panadería", "soldOut": true }
+    {
+      "id": 1,
+      "name": "Flat white",
+      "price": 62,
+      "category": "café",
+      "soldOut": false
+    },
+    {
+      "id": 2,
+      "name": "Chai latte con leche de avena",
+      "price": 74,
+      "category": "té",
+      "soldOut": false
+    },
+    {
+      "id": 3,
+      "name": "Espresso doble",
+      "price": 45,
+      "category": "café",
+      "soldOut": false
+    },
+    {
+      "id": 4,
+      "name": "Cold brew de origen Chiapas con espuma de vainilla",
+      "price": 85,
+      "category": "café",
+      "soldOut": false
+    },
+    {
+      "id": 5,
+      "name": "Matcha latte",
+      "price": 78,
+      "category": "té",
+      "soldOut": false
+    },
+    {
+      "id": 6,
+      "name": "Croissant de mantequilla",
+      "price": 48,
+      "category": "panadería",
+      "soldOut": false
+    },
+    {
+      "id": 7,
+      "name": "Concha de vainilla",
+      "price": 32,
+      "category": "panadería",
+      "soldOut": false
+    }
   ],
   "orders": [
     {
       "id": 101,
       "customer": "Mariana",
-      "items": [{ "menuId": 1, "qty": 2, "notes": "extra caliente" }],
-      "status": "preparando",
+      "items": [
+        {
+          "menuId": 1,
+          "qty": 2,
+          "notes": "extra caliente"
+        }
+      ],
+      "status": "entregado",
       "createdAt": "2026-11-24T09:12:00"
     },
     {
       "id": 102,
       "customer": "José Guadalupe Hernández Villaseñor",
       "items": [
-        { "menuId": 4, "qty": 1, "notes": "poco hielo, sin vainilla, pero con espuma (¿se puede?)" },
-        { "menuId": 6, "qty": 3, "notes": "" }
+        {
+          "menuId": 4,
+          "qty": 1,
+          "notes": "poco hielo, sin vainilla, pero con espuma (¿se puede?)"
+        },
+        {
+          "menuId": 6,
+          "qty": 3,
+          "notes": ""
+        }
       ],
-      "status": "recibido",
+      "status": "entregado",
       "createdAt": "2026-11-24T09:14:00"
     },
     {
       "id": 103,
       "customer": "Ana",
-      "items": [{ "menuId": 3, "qty": 1, "notes": "" }],
-      "status": "listo",
+      "items": [
+        {
+          "menuId": 3,
+          "qty": 1,
+          "notes": ""
+        }
+      ],
+      "status": "entregado",
       "createdAt": "2026-11-24T09:05:00"
+    },
+    {
+      "customer": "Mariana",
+      "items": [
+        {
+          "menuId": 3,
+          "qty": 3,
+          "notes": ""
+        }
+      ],
+      "status": "entregado",
+      "createdAt": "2026-11-27T23:20:37.020Z",
+      "id": 104
+    },
+    {
+      "customer": "Mariana",
+      "items": [
+        {
+          "menuId": 3,
+          "qty": 2,
+          "notes": ""
+        }
+      ],
+      "status": "entregado",
+      "createdAt": "2026-11-28T00:05:43.579Z",
+      "id": 105
+    },
+    {
+      "customer": "Mariana",
+      "items": [
+        {
+          "menuId": 5,
+          "qty": 1,
+          "notes": ""
+        }
+      ],
+      "status": "entregado",
+      "createdAt": "2026-11-28T00:14:27.249Z",
+      "id": 106
     }
   ]
 }

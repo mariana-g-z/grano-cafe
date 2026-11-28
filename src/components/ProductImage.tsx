@@ -1,6 +1,25 @@
-// El JSON no trae fotos: se usa un glifo por categoría sobre el fondo lavanda del diseño.
-// Para usar fotos reales, basta cambiar este componente.
+import { useState } from 'react';
 import type { ReactNode } from 'react';
+
+import flatWhite from '../assets/flat-white.png';
+import chaiLatte from '../assets/chai-latte.png';
+import espressoDoble from '../assets/espresso-doble.png';
+import coldBrew from '../assets/cold-brew.png';
+import matchaLatte from '../assets/matcha.png';
+import croissant from '../assets/croissant.png';
+import concha from '../assets/concha.png';
+
+// Mapa nombre del producto → imagen importada.
+// Las claves deben coincidir EXACTAMENTE con el "name" del db.json.
+const BY_NAME: Record<string, string> = {
+  'Flat white': flatWhite,
+  'Chai latte con leche de avena': chaiLatte,
+  'Espresso doble': espressoDoble,
+  'Cold brew de origen Chiapas con espuma de vainilla': coldBrew,
+  'Matcha latte': matchaLatte,
+  'Croissant de mantequilla': croissant,
+  'Concha de vainilla': concha,
+};
 
 const GLYPHS: Record<string, ReactNode> = {
   café: (
@@ -25,12 +44,26 @@ const GLYPHS: Record<string, ReactNode> = {
   ),
 };
 
-export default function ProductImage({ category, className = '' }: { category?: string; className?: string }) {
+interface Props {
+  name?: string;
+  category?: string;
+  className?: string;
+}
+
+export default function ProductImage({ name, category, className = '' }: Props) {
+  const [failed, setFailed] = useState(false);
+  const src = name ? BY_NAME[name] : undefined;
+  const showImage = src && !failed;
+
   return (
     <div className={`product-image ${className}`} aria-hidden="true">
-      <svg viewBox="0 0 84 84" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
-        {GLYPHS[category ?? ''] ?? GLYPHS['café']}
-      </svg>
+      {showImage ? (
+        <img src={src} alt="" loading="lazy" onError={() => setFailed(true)} />
+      ) : (
+        <svg viewBox="0 0 84 84" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+          {GLYPHS[category ?? ''] ?? GLYPHS['café']}
+        </svg>
+      )}
     </div>
   );
 }

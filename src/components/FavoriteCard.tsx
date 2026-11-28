@@ -16,7 +16,7 @@ export default function FavoriteCard({ product, qty, onAdd, onSetQty }: Props) {
   const { name, category, price, soldOut } = product;
   return (
     <article className={`favorite-card${soldOut ? ' is-soldout' : ''}`}>
-      <ProductImage category={category} className="favorite-card__image" />
+       <ProductImage name={name} category={category} />
       <div className="favorite-card__info">
         <h3 className="favorite-card__name clamp-2" title={name}>{name}</h3>
         <p className="truncate">{category}</p>
