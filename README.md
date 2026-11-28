@@ -1,6 +1,8 @@
 # Grano — pedidos desde el celular, cola en barra
+
 **Correr:** Node ≥ 20 → `npm install && npm run dev` (levanta la API mock en :3001 con 600 ms de latencia y la app en :5173).
 Cliente: `/` (pensado para 375 px) · Barra: `/cocina` (pensada para tablet/laptop). `db.json` es el original sin cambios (json-server lo modifica al crear/avanzar pedidos; `git checkout db.json` lo restaura).
+
 **Idea:** la sugerida (Grano), implementada desde mi diseño en Figma. Pantallas clave: menú + pedido (cliente) y cola de pedidos + disponibilidad (barra).
 https://www.figma.com/design/DSts2zUZkJLhyyhLPwB5Pl/Grano?node-id=0-1&t=XaEHOCgwKohWt7g0-1
 **Decisiones:** "Pedir lo de siempre" repite el último pedido en 2 toques (tocar + confirmar). Si un producto se agota mientras armas el pedido, el menú (se refresca cada 5 s) lo marca, el total lo excluye y el botón pide quitarlo.
